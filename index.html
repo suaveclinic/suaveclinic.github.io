@@ -26,6 +26,16 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .js .rv{opacity:0;transform:translateY(46px) scale(.97);transition:opacity .8s,transform .9s cubic-bezier(.16,1,.3,1);transition-delay:calc(var(--i,0)*80ms)}.js .rv.in{opacity:1;transform:none}
 
 #send .btn{gap:8px}
+/* اختبار البوتوكس */
+.hb{display:flex;flex-wrap:wrap;gap:10px}@media(max-width:620px){.big .hb{flex-wrap:nowrap;gap:8px}.big .hb .btn{flex:1;min-height:48px;padding:4px 8px;font-size:15px}}
+#bf{width:100%;max-width:400px;margin:auto;display:block}#bf .l{fill:none;stroke:#cfd3c8;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}#bf .h{stroke:#c9a04a;stroke-width:1.3;opacity:.75}
+#bf g[data-z]{cursor:pointer}#bf .z{fill:#f3cb78;fill-opacity:.07;stroke:#f3cb78;stroke-opacity:.45;stroke-width:1;stroke-dasharray:3 5;transition:fill-opacity .3s}#bf g:hover .z,#bf [data-s="1"] .z{fill-opacity:.13}#bf [data-s="2"] .z{fill-opacity:.24}#bf [data-s="0"] .z{fill-opacity:0;stroke-opacity:.25}
+#bf .k{fill:none;stroke:#f3cb78;stroke-width:1.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .7s cubic-bezier(.3,0,.2,1),stroke-width .3s}#bf [data-s="1"] .k,#bf [data-s="2"] .k{stroke-dashoffset:0}#bf [data-s="2"] .k{stroke-width:3.2}
+.bq{border:0;padding:0;margin:0 0 18px}.bq legend{padding:0;font-size:17px;color:var(--ink)}.bq legend span{color:var(--dim);font-size:14px;margin-inline-start:8px}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}.sg button,.fl label{min-height:46px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-size:15px;line-height:1.5}.sg button:hover,.fl label:hover{border-color:var(--gold)}.sg button[aria-pressed=true],.fl label:has(:checked){background:var(--foil);color:var(--on);font-weight:500}
+.fl{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.fl label{display:flex;align-items:center;gap:8px;padding:4px 16px;cursor:pointer}.fl input{accent-color:#14211c;flex:none;width:16px;height:16px;min-height:0;padding:0;margin:0}.fl label:has(:focus-visible){outline:2px solid #fff;outline-offset:2px}
+#br{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px 28px;margin-top:26px}#br h3{font-size:26px;color:var(--hot)}#br p{margin:6px 0 0;color:var(--ink)}#br .btn{margin-top:20px}
+.mt{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}.mt i{height:6px;border-radius:9px;background:#14211c;overflow:hidden}.mt i::after{content:"";display:block;height:100%;background:var(--foil);transform:scaleX(0);transform-origin:right;transition:transform .5s}.mt i.on::after{transform:none}
 #open{display:none}.js #open{display:block;position:fixed;inset:0;z-index:20;cursor:pointer}.go #open{pointer-events:none}#open i{position:absolute;inset:0;background:#14211c}
 #open svg{position:absolute;inset:0;margin:auto;height:min(500px,62vh,96vw);width:auto;aspect-ratio:996/1160;overflow:visible;will-change:transform}
 #open mask path{fill:none;stroke:#fff}.js #mk{opacity:0}.go #mk{animation:mkin .3s 1s both}@keyframes mkin{from{opacity:0}to{opacity:1}}
@@ -140,7 +150,7 @@ window.reveal=()=>{const h=document.documentElement,box=document.getElementById(
 <div class="hero">
 <div class="big"><div class="bg"></div>
 <div id="mk" role="img" aria-label="شعار عيادة سواڤ الذهبي يدور"><img src="brand/mark.webp" alt=""></div>
-<div class="t"><h1>حيث يلتقي الطب بالجمال</h1><p>طب الأسنان والتجميل في مساحة صُممت لتليق بك، في المنصور، بغداد.</p><a class="btn" href="#book">احجز موعداً</a></div>
+<div class="t"><h1>حيث يلتقي الطب بالجمال</h1><p>طب الأسنان والتجميل في مساحة صُممت لتليق بك، في المنصور، بغداد.</p><div class="hb"><a class="btn" href="#book">احجز موعداً</a><a class="btn alt" href="#botox">اختبار البوتوكس</a></div></div>
 <div class="soc"><a id="ig" aria-label="حساب العيادة في إنستغرام"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.700"/><path d="M16.500 7.500H16.600"/></svg></a><a id="mp" aria-label="موقع العيادة على الخريطة"><svg class="i" viewBox="0 0 24 24"><path d="M12 21C7 15.500 5 12.500 5 10A7 7 0 0 1 19 10C19 12.500 17 15.500 12 21Z"/><circle cx="12" cy="10" r="2.500"/></svg></a></div></div>
 <div class="st rv"><b>علاج</b><span>حشوات وعصب وزراعة</span><svg viewBox="0 0 200 80" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path opacity=".22" d="M0 42H60L70 30L80 42H92L102 8L114 74L124 42H138L148 32L158 42H200"/><path class="ecg" pathLength="300" d="M0 42H60L70 30L80 42H92L102 8L114 74L124 42H138L148 32L158 42H200"/></svg></div>
 <a class="wr rv" href="#services"><video class="gl" src="implant.mp4" poster="implant.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video><i class="pl"><svg viewBox="0 0 24 24"><path d="M7 4L20 12L7 20Z"/></svg></i><span>شاهد العلاجات</span></a>
@@ -157,6 +167,19 @@ window.reveal=()=>{const h=document.documentElement,box=document.getElementById(
 <div id="res"><div aria-live="polite"><h3 id="rt"></h3><p id="rp"></p></div><a class="btn" id="add" href="#book">أكمل طلب الموعد</a></div>
 <p class="note">هذا إرشاد عام ولا يغني عن الفحص. إذا امتد التورم إلى الوجه أو الرقبة، أو صعُب البلع أو التنفس، فتوجّه إلى الطوارئ فوراً.</p></div></div></section>
 
+<section id="botox"><h2>هل تحتاج إلى البوتوكس؟</h2><p class="lead rv">قف أمام المرآة وجرّب الحركات الثلاث، ثم اختر متى تظهر الخطوط في كل منطقة.</p>
+<div class="fg rv"><div><svg id="bf" viewBox="20 24 360 440" aria-hidden="true">
+<path class="l h" d="M200 42C118 34 70 92 74 178C76 246 66 300 44 352M200 42C282 34 330 92 326 178C324 246 334 300 356 352M200 60C150 66 112 104 97 172M200 60C250 66 288 104 303 172M200 50C132 48 84 104 87 184C88 250 80 312 62 366M200 50C268 48 316 104 313 184C312 250 320 312 338 366"/>
+<path class="l" d="M97 172C94 246 112 304 144 342C164 367 182 376 200 376C218 376 236 367 256 342C288 304 306 246 303 172M158 358C160 396 150 412 118 426C92 436 72 446 60 460M242 358C240 396 250 412 282 426C308 436 328 446 340 460"/>
+<path class="l" d="M126 184C140 171 164 170 184 180M274 184C260 171 236 170 216 180" style="stroke-width:3"/>
+<path class="l" d="M130 210C142 193 168 192 182 211C168 220 144 220 130 210M270 210C258 193 232 192 218 211C232 220 256 220 270 210M126 206L130 210M274 206L270 210M193 216C191 240 186 254 183 264C182 273 190 277 200 277C210 277 218 273 217 264"/>
+<circle class="l" cx="157" cy="207" r="8"/><circle class="l" cx="243" cy="207" r="8"/><circle cx="157" cy="207" r="3" fill="#cfd3c8"/><circle cx="243" cy="207" r="3" fill="#cfd3c8"/>
+<path class="l" d="M170 312C181 304 192 301 200 305C208 301 219 304 230 312C217 328 183 328 170 312C188 315 212 315 230 312M190 340C196 343 204 343 210 340"/>
+<g data-z="0"><ellipse class="z" cx="200" cy="121" rx="80" ry="33"/><path class="k" pathLength="1" d="M146 110C174 101 226 101 254 110"/><path class="k" pathLength="1" d="M138 124C172 114 228 114 262 124"/><path class="k" pathLength="1" d="M144 138C176 129 224 129 256 138"/></g>
+<g data-z="1"><ellipse class="z" cx="200" cy="180" rx="15" ry="24"/><path class="k" pathLength="1" d="M195 166C191 175 191 184 195 194"/><path class="k" pathLength="1" d="M205 166C209 175 209 184 205 194"/></g>
+<g data-z="2"><ellipse class="z" cx="112" cy="209" rx="14" ry="26"/><ellipse class="z" cx="288" cy="209" rx="14" ry="26"/><path class="k" pathLength="1" d="M121 201L106 193"/><path class="k" pathLength="1" d="M119 210H103"/><path class="k" pathLength="1" d="M121 218L107 228"/><path class="k" pathLength="1" d="M279 201L294 193"/><path class="k" pathLength="1" d="M281 210H297"/><path class="k" pathLength="1" d="M279 218L293 228"/></g></svg></div><div><fieldset class="bq"><legend>الجبهة <span>ارفع حاجبيك</span></legend><div class="sg" data-z="0"><button type="button" aria-pressed="false" data-v="0">لا تظهر</button><button type="button" aria-pressed="false" data-v="1">عند الحركة</button><button type="button" aria-pressed="false" data-v="2">دائماً</button></div></fieldset><fieldset class="bq"><legend>بين الحاجبين <span>اعبس</span></legend><div class="sg" data-z="1"><button type="button" aria-pressed="false" data-v="0">لا تظهر</button><button type="button" aria-pressed="false" data-v="1">عند الحركة</button><button type="button" aria-pressed="false" data-v="2">دائماً</button></div></fieldset><fieldset class="bq"><legend>حول العينين <span>ابتسم</span></legend><div class="sg" data-z="2"><button type="button" aria-pressed="false" data-v="0">لا تظهر</button><button type="button" aria-pressed="false" data-v="1">عند الحركة</button><button type="button" aria-pressed="false" data-v="2">دائماً</button></div></fieldset><fieldset class="bq"><legend>هل ينطبق عليك شيء من هذا؟</legend><div class="fl" id="bx"><label><input type="checkbox" value="عمري أقل من 18 سنة">عمري أقل من 18 سنة</label><label><input type="checkbox" value="حمل أو رضاعة">حمل أو رضاعة</label><label><input type="checkbox" value="مرض في الأعصاب أو العضلات">مرض في الأعصاب أو العضلات</label><label><input type="checkbox" value="حساسية سابقة من البوتوكس">حساسية سابقة من البوتوكس</label><label><input type="checkbox" value="التهاب في جلد الوجه">التهاب في جلد الوجه</label></div></fieldset>
+<div id="br"><div class="mt" id="bm" aria-hidden="true"><i></i><i></i><i></i></div><div aria-live="polite"><h3 id="bt"></h3><p id="bp"></p></div><a class="btn" id="bb" href="#book" hidden>احجز استشارة</a></div>
+<p class="note">نتيجة إرشادية وليست تشخيصاً، والطبيب يقرر بعد فحص الوجه. البوتوكس يخفف خطوط التعبير مؤقتاً، لنحو 3 إلى 4 أشهر، ولا يعالج الجفاف أو التصبغات.</p></div></div></section>
 <section id="team" class="stone"><h2>الأطباء</h2><ul id="docs"></ul></section>
 <section id="process" class="stone" style="margin-top:-1px;padding-top:0"><h2>زيارتك الأولى، خطوة بخطوة</h2><div class="tl rv" id="tl">
 <div><h3>نسمع منك</h3><p>تاريخك الصحي وأدويتك وحساسيتك، وما الذي يزعجك.</p></div>
@@ -357,6 +380,24 @@ $('arch').addEventListener('keydown',e=>{const g=e.target.closest('[data-f]');if
 $('sym').addEventListener('click',e=>{const b=e.target.closest('button');if(b){sym=+b.dataset.i;if(!used){used=1;teeth=[]}draw();save()}});
 let linked=0;
 $('add').addEventListener('click',()=>{linked=1;$('service').value=Y[sym][1];const t=(teeth.length?teeth.map(nameOf).join('، ')+': ':'')+Y[sym][0];if(!$('notes').value.includes(t))$('notes').value=($('notes').value?$('notes').value+'\n':'')+t;save()});
+
+/* اختبار البوتوكس: 0 لا تظهر، 1 عند الحركة، 2 دائماً */
+const bz=[null,null,null],BN=['الجبهة','بين الحاجبين','حول العينين'],BV=['لا تظهر','عند الحركة','دائماً'],flags=()=>Q('#bx input:checked').map(i=>i.value);
+const bdraw=()=>{const f=flags(),left=bz.filter(v=>v===null).length,sum=bz.reduce((a,v)=>a+(v||0),0),fixed=bz.includes(2),young=$('bx').querySelector('input').checked;
+ Q('#bf [data-z]').forEach(g=>{const v=bz[g.dataset.z];v===null?g.removeAttribute('data-s'):g.dataset.s=v});
+ Q('.sg button').forEach(b=>b.setAttribute('aria-pressed',bz[b.parentNode.dataset.z]===+b.dataset.v));
+ let n=0,t,p;
+ if(young){t='غير مناسب لعمرك';p='لا يُنصح بالبوتوكس التجميلي قبل سن 18.'}
+ else if(f.length){t='استشر الطبيب أولاً';p='ما اخترته قد يمنع الحقن أو يؤجله. أخبر الطبيب به قبل أي قرار.'}
+ else if(left){t=left===3?'ابدأ بالجبهة':'أكمل المناطق الباقية';p=left===3?'ارفع حاجبيك أمام المرآة وانظر هل تظهر خطوط عرضية.':'تظهر النتيجة بعد اختيار المناطق الثلاث.'}
+ else if(!sum){t='لا تحتاج إليه الآن';p='لا تظهر خطوط تعبير في المناطق الثلاث، فلا سبب واضحاً للبوتوكس.'}
+ else{n=sum<3?1:sum<5?2:3;t=['حاجة بسيطة','حاجة متوسطة','حاجة واضحة'][n-1];p=fixed?'لديك خطوط تبقى والوجه مرتاح. قد يخففها البوتوكس، لكن استجابتها أقل من خطوط الحركة، وقد يقترح الطبيب علاجاً آخر معه.':'خطوطك تظهر مع الحركة فقط، وهي أكثر ما يستجيب للبوتوكس. علاجها اختياري ويعود إلى رغبتك.'}
+ $('bt').textContent=t;$('bp').textContent=p;[...$('bm').children].forEach((e,i)=>e.classList.toggle('on',i<n));$('bm').hidden=!n;$('bb').hidden=young||!(f.length||n)};
+Q('.sg').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(b){bz[g.dataset.z]=+b.dataset.v;bdraw()}}));
+$('bf').addEventListener('click',e=>{const g=e.target.closest('[data-z]');if(g){const i=g.dataset.z;bz[i]=bz[i]===null?1:(bz[i]+1)%3;bdraw()}});
+$('bx').addEventListener('change',bdraw);
+$('bb').addEventListener('click',()=>{const f=flags(),z=bz.map((v,i)=>v===null?'':BN[i]+' '+BV[v]).filter(Boolean),t='اختبار البوتوكس: '+[z.length?'الخطوط '+z.join('، '):'',f.join('، ')].filter(Boolean).join('. ');$('service').value='تجميل غير جراحي';$('notes').value=[...$('notes').value.split('\n').filter(l=>l&&!l.startsWith('اختبار البوتوكس:')),t].join('\n');$('out').hidden=true;save()});
+bdraw();
 
 /* التواصل والحجز */
 const NUM=[{p:CLINIC.phone,w:CLINIC.whatsapp},{p:CLINIC.phone2,w:CLINIC.whatsapp2}].filter(n=>n.p),DM='https://ig.me/m/'+encodeURIComponent(CLINIC.instagram),
